@@ -1,0 +1,7 @@
+{
+  "name": "CircleCoin",
+  "description": "An application that rewards users with 'CircleCoins' for recycling and reusing items. Users can take a picture of their eco-friendly act, get it validated by AI, and redeem coins for in-game items. A partner portal is also available for businesses to issue QR-based vouchers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
